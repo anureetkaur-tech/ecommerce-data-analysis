@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Products</h2>
+
+<div class="container">
+{% for p in products %}
+    <div class="card">
+        <h3>{{ p.PRODUCT_NAME }}</h3>
+        <p>₹{{ p.PRICE }}</p>
+
+        <form method="post" action="/add_to_cart">
+            <input type="hidden" name="product_id" value="{{ p.PRODUCT_ID }}">
+            <input type="number" name="quantity" value="1" min="1">
+            <button>Add</button>
+        </form>
+    </div>
+{% endfor %}
+</div>
+
+<a href="/cart">Go to Cart 🛒</a>
+
+</body>
+</html>

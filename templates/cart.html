@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart</title>
+</head>
+<body>
+
+<h2>Your Cart</h2>
+
+<table border="1">
+<tr>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Quantity</th>
+</tr>
+
+{% for item in items %}
+<tr>
+    <td>{{ item.PRODUCT_NAME }}</td>
+    <td>{{ item.PRICE }}</td>
+    <td>{{ item.QUANTITY }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/">Back</a>
+
+</body>
+</html>
