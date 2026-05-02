@@ -1,7 +1,9 @@
  Screenshots
-
-#UI Page
-![ui](ui.png)
+home page
+![home](home.png)
 
  Analysis
 ![graph](graph.png)
+
+cart
+![cart](cart.png)
